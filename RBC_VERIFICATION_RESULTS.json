@@ -1,0 +1,5 @@
+{
+ "schema": "cain42.rbc.verification.v1",
+ "exit": 0,
+ "output": "OK: RBC verified \u2014 2 salts, 256 arm-world rows re-derived, 241 memory entries checked"
+}

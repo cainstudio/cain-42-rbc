@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.nfc.public_check.v1",
+ "checks": 28,
+ "passed": 28,
+ "failed": 0,
+ "results": [
+  {
+   "check": "https://cainstudio.online/rbc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online/rbc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://cainstudio.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "829 ROBUST_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://cainstudio.online block in top stack",
+   "ok": true,
+   "detail": "rank=1 [('pcg', '830'), ('rbc', '829'), ('dst', '827'), ('gmc', '826'), ('prm', '824'), ('man', '823')]"
+  },
+  {
+   "check": "https://cainstudio.online claim C-RBC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/rbc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online/rbc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://mcpgate.online snapshot seal/verdict",
+   "ok": true,
+   "detail": "829 ROBUST_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://mcpgate.online block in top stack",
+   "ok": true,
+   "detail": "rank=1 [('pcg', '830'), ('rbc', '829'), ('dst', '827'), ('gmc', '826'), ('prm', '824'), ('man', '823')]"
+  },
+  {
+   "check": "https://mcpgate.online claim C-RBC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/rbc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click page status/identity",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click/rbc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "https://clawx.click snapshot seal/verdict",
+   "ok": true,
+   "detail": "829 ROBUST_CONFORMAL_SUPPORTED"
+  },
+  {
+   "check": "https://clawx.click block in top stack",
+   "ok": true,
+   "detail": "rank=1 [('pcg', '830'), ('rbc', '829'), ('dst', '827'), ('gmc', '826'), ('prm', '824'), ('man', '823')]"
+  },
+  {
+   "check": "https://clawx.click claim C-RBC",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click changelog",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click bundle merkle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf/rbc.html 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf/rbc-snapshot.json 200",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "check": "hf snapshot seal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "hf homepage block",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
